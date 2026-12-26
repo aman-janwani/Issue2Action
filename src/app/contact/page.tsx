@@ -52,8 +52,8 @@ export default function Contact() {
         <p className="text-sm text-gray-400">Based in India • IST Timezone</p>
         <p className="mt-4">
           <strong>Website:</strong>{" "}
-          <a href="https://issue2action.nrbuilt.live" className="text-blue-400">
-            issue2action.nrbuilt.live
+          <a href="https://issues2action.amanjanwani.in" className="text-blue-400">
+            issues2action.amanjanwani.in
           </a>
         </p>
       </div>

@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     "Software Team Tools",
     "Engineering Workflow Automation"
   ],
-  authors: [{ name: "Aman Janwani", url: "https://amanjanwani.me" }],
+  authors: [{ name: "Aman Janwani", url: "https://www.amanjanwani.in" }],
   creator: "Aman Janwani",
   applicationName: "Issues2Action",
   robots: {
@@ -43,11 +43,11 @@ export const metadata: Metadata = {
     title: "Issues2Action – AI-Powered Sprint Planning from GitHub Issues",
     description:
       "Generate development plans from GitHub issues using AI. Ideal for dev teams, freelancers, and open-source maintainers.",
-    url: "https://issue2action.nrbuilt.live", // Replace with your actual domain
+    url: "https://issues2action.amanjanwani.in", // Replace with your actual domain
     siteName: "Issues2Action",
     images: [
       {
-        url: "https://issue2action.nrbuilt.live/og.png", // Replace with a real OG image
+        url: "https://issues2action.amanjanwani.in/og.png", // Replace with a real OG image
         width: 1200,
         height: 630,
         alt: "Issues2Action – AI Sprint Planning from GitHub Issues",
@@ -62,7 +62,7 @@ export const metadata: Metadata = {
     description:
       "Convert GitHub issues into structured plans with PRs, tasks, and timelines. A productivity booster for modern developers.",
     creator: "@amanjanwani14", // Optional
-    images: ["https://issue2action.nrbuilt.live/og.png"], // Replace with actual image
+    images: ["https://issues2action.amanjanwani.in/og.png"], // Replace with actual image
   },
   category: "technology",
 };
